@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <section id="register">
+        <form action="" method="POST" id="register-form">
+            <label for="username">Username</label><br>
+            <input type="text" name="username" id="username" placeholder="Input your username"><br>
+        
+            <label for="email">Email</label><br>
+            <input type="text" name="email" id="email" placeholder="Input your email"><br>
+
+            <label for="password">Password</label><br>
+            <input type="password" name="password" id="password" placeholder="Input Your Password"><br>
+
+            <label for="confirm-password">Confirm Password</label><br>
+            <input type="password" name="confirm-password" id="confirm-password" placeholder="Input Your Password"><br>
+
+            <input type="radio" name="gender" id="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female">
+            <label for="female">Female</label><br>
+            
+            <input type="checkbox" name="agree" id="agree">
+            <label for="agree">I agree with the terms and conditions</label><br>
+
+            <button type="reset">Reset</button>
+            <!-- <button type="submit">Submit</button> -->
+            <button type="button" onclick="validateData()">Submit</button>
+        </form>
+    </section>
+
+    <section id="output">
+
+    </section>
+</body>
+</html>

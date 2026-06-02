@@ -1,0 +1,30 @@
+List Website Kelvin Minor
+
+===
+
+Function
+http://minorkelvin.com/material/function
+
+Pre-Calculus
+http://minorkelvin.com/material/precalc
+
+Limit
+http://minorkelvin.com/material/limit
+
+Derivative
+http://minorkelvin.com/material/derivative
+
+Integration
+http://minorkelvin.com/material/integration
+
+Error Metrics
+http://minorkelvin.com/material/errormetrics
+
+System Linear Equation
+http://minorkelvin.com/material/sle
+
+Polynomial
+http://minorkelvin.com/material/polynomial
+
+Machine Learning
+http://minorkelvin.com/material/machinelearning
